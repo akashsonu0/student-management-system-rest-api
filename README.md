@@ -153,11 +153,3 @@ http://localhost:9999/swagger-ui-custom.html
 ## 👨‍💻 Author
 
 **Akash Sonu**
-
-B.Tech CSE Student
-
-Maharshi Dayanand University, Rohtak
-
-GitHub: https://github.com/akashsonu0
-
-LinkedIn: [www.linkedin.com/in/akash-sonu-99698628a](http://www.linkedin.com/in/akash-sonu-99698628a)
